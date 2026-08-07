@@ -1,270 +1,175 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Vishal+Saini;AI+%26+Backend+Developer;Building+Intelligent+Systems" alt="Typing SVG" />
-</h1>
-
-<h3 align="center">AI & Backend Developer · BTech CSE (AI) · Building products that think</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:F59E0B&height=220&section=header&text=Vishal%20Saini&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20Backend%20Architect%20%C2%B7%20Python%20Developer&descSize=18&descColor=d4d4d4&descAlignY=55" width="100%" />
 
 <p align="center">
+  <em>I design and build intelligent systems — from LLM orchestration and RAG pipelines to scalable backend infrastructure.</em>
+</p>
+
+<br>
+
+<p align="center">
+  <a href="https://vishal-saini.me"><img src="https://img.shields.io/badge/Portfolio-vishal--saini.me-F59E0B?style=for-the-badge&logoColor=white" /></a>
   <a href="https://linkedin.com/in/vishal-saini16"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:vishalsaini160204@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:vishalsaini160204@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/vishal160204"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vishal160204&label=Profile+Views&color=8B5CF6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vishal160204&label=Profile+Views&color=F59E0B&style=flat" alt="Profile views" />
 </p>
 
----
+<br>
 
-### 🚀 About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1" width="100%" />
 
-- 🔭 Building **AI-powered applications & distributed backend systems**
-- 🌱 Deep-diving into **LLMs, RAG pipelines, Event-Driven Architecture & Cloud infra**
-- 💡 Passionate about **Computer Graphics, AI Agents, and Real-time Apps**
-- 🎯 Focused on building products that solve real user problems at scale
-- ⚡ Fun fact: I optimize for **sub-1s chatbot TTFT** and **sub-2s voice latency**
+<br>
 
----
+## About
 
-### 🛠️ Tech Stack
+I'm an AI Engineer with a strong backend foundation, currently pursuing BTech in CSE (AI). I build production-grade intelligent systems — the kind that go beyond prototypes and actually work at scale.
 
-#### 💻 Languages
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,bash,c,sql" />
-</p>
+My day-to-day involves designing LLM-powered applications, building multi-agent workflows, setting up RAG pipelines, and writing the backend services that tie everything together. I care about clean architecture, low-latency systems, and shipping things that solve real problems.
 
-#### ⚙️ Backend & Frameworks
-<p align="left">
-<img src="https://skillicons.dev/icons?i=fastapi,express,nodejs,django" />
-</p>
+I work primarily with **Python** and its ecosystem — FastAPI, Django, LangChain, LangGraph, PyTorch — and use **C++** when performance is critical. Most of my recent work has been at the intersection of AI and backend engineering: building the infrastructure that makes AI products reliable, fast, and deployable.
 
-#### 🗄️ Databases & Cloud
-<p align="left">
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,dynamodb,redis,aws,azure" />
-</p>
+<br>
 
-#### 🤖 AI / ML
-<p align="left">
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1" width="100%" />
 
-#### 🔧 Tools & DevOps
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
-</p>
+<br>
 
----
-
-## 🏆 Featured Project
-
-<h2 align="center">
-  <img src="https://img.shields.io/badge/🧠-ThinkAloud.ai-8B5CF6?style=for-the-badge&labelColor=080810" />
-</h2>
-
-<p align="center">
-  <em>AI-powered interview preparation platform for tomorrow's elite engineers</em>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/LiveKit-FF4785?style=flat-square&logo=webrtc&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-</p>
-
----
-
-### 📸 Platform Screenshots
+## What I Work On
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="./assets/thinkaloud_homepage.png" alt="ThinkAloud Landing Page" width="100%" />
-      <br />
-      <strong>🏠 Landing Page</strong>
-      <br />
-      <sub>Premium dark UI with luxury branding — "Master Technical Loops With AI"</sub>
+    <td width="50%">
+      <h3>AI & LLM Systems</h3>
+      <ul>
+        <li>LLM application architecture and prompt engineering</li>
+        <li>Multi-agent systems using LangGraph</li>
+        <li>RAG pipelines with vector databases</li>
+        <li>AI voice agents with real-time streaming</li>
+        <li>LLM evaluation, tracing, and observability</li>
+      </ul>
     </td>
-    <td align="center" width="50%">
-      <img src="./assets/thinkaloud_ai_chat.png" alt="ThinkAloud AI Chat" width="100%" />
-      <br />
-      <strong>💬 AI Chat Interface</strong>
-      <br />
-      <sub>ChatGPT-style AI assistant with study planning, code generation & data analysis</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <img src="./assets/thinkaloud_interview_arena.png" alt="ThinkAloud Interview Arena" width="70%" />
-      <br />
-      <strong>🎙️ AI Interview Arena</strong>
-      <br />
-      <sub>Live coding environment with real-time AI voice interviewer, test execution & video feeds</sub>
+    <td width="50%">
+      <h3>Backend Engineering</h3>
+      <ul>
+        <li>Distributed microservices with FastAPI & Django</li>
+        <li>Event-driven architectures using Redis Pub/Sub</li>
+        <li>Async task processing with Celery & SQS</li>
+        <li>Database design with PostgreSQL & Redis</li>
+        <li>Cloud deployments on AWS & Azure</li>
+      </ul>
     </td>
   </tr>
 </table>
 
----
+<br>
 
-### 💡 What is ThinkAloud.ai?
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1" width="100%" />
 
-ThinkAloud.ai is an **AI-powered interview preparation and learning platform** that helps software engineers and CS students practice technical interviews, behavioral rounds, system design discussions, and coding assessments through **real-time AI-driven voice interactions**.
+<br>
 
-The platform combines **distributed backend systems**, **event-driven architecture**, and **AI-powered voice agents** to deliver an interactive interview experience while continuously tracking user progress and learning outcomes.
-
----
-
-### ✨ Key Features
-
-| Feature | Description |
-|---------|-------------|
-| 🎙️ **AI Mock Interviews** | Real-time AI-powered interviews for DSA, System Design & Behavioral rounds |
-| 🗣️ **Voice Conversations** | Natural voice interactions with AI interviewers via LiveKit WebRTC |
-| 📊 **Smart Analytics** | Automated evaluation, skill scoring & personalized performance feedback |
-| 💻 **Secure Code Runner** | Sandboxed coding environment for live DSA practice during interviews |
-| 🗺️ **Learning Roadmaps** | AI-generated study plans with progress tracking |
-| ⚡ **Low Latency** | Sub-1s chatbot TTFT · Sub-2s voice response latency |
-
----
-
-### 🏗️ Architecture Overview
-
-ThinkAloud follows a **distributed microservices architecture** with three independently deployable services communicating through **asynchronous events**.
-
-```
-┌─────────────────────────────────────────────────────────────────────┐
-│                         ThinkAloud.ai Platform                      │
-├──────────────────┬──────────────────────┬───────────────────────────┤
-│   User Service   │    Main Service      │  AI Interviewer Service   │
-│                  │                      │                           │
-│  • Auth & JWT    │  • DSA Practice      │  • Realtime AI Interviews │
-│  • User Profiles │  • Roadmaps          │  • Voice Agent (LiveKit)  │
-│  • Skill Scoring │  • Dashboard/        │  • LangGraph Workflows    │
-│  • Progress      │    Analytics         │  • Interview Grading      │
-│    Tracking      │  • Secure Code       │  • Feedback Generation    │
-│  • Event         │    Execution         │  • Transcript Analysis    │
-│    Consumption   │  • Progress Viz      │                           │
-├──────────────────┴──────────────────────┴───────────────────────────┤
-│                    Redis Pub/Sub Event Bus                          │
-├─────────────────────────────────────────────────────────────────────┤
-│  PostgreSQL  │  Redis Cache  │  Amazon SQS  │  AWS Lambda           │
-└─────────────────────────────────────────────────────────────────────┘
-```
-
-#### 🔄 Event-Driven Workflow
-
-```
-User completes interview → AI Service publishes InterviewCompleted event
-                         → User Service consumes event
-                         → Skills & history updated
-                         → Analytics available on dashboard
-```
-
-> Services are **loosely coupled** via Redis Pub/Sub, enabling independent scaling and deployment.
-
----
-
-### 🎯 Real-time AI Infrastructure
-
-| Component | Technology | Purpose |
-|-----------|-----------|---------|
-| WebRTC Communication | **LiveKit** | Low-latency audio/video streaming |
-| Interview Orchestration | **LangGraph** | Stateful multi-step interview workflows |
-| Voice Detection | **VAD** | Real-time voice activity detection |
-| Speech Synthesis | **Streaming TTS** | Natural AI voice responses |
-| Interview Logic | **LLM + Tool Calling** | Context-aware reasoning & evaluation |
-
-#### ⚡ Performance Targets
-```
-Chatbot TTFT ............. < 1 second
-Voice Response Latency ... < 2 seconds
-Interview Experience ..... Natural conversational flow
-```
-
----
-
-### ☁️ Infrastructure & Observability
-
-**Deployed across AWS + Azure** with production-grade monitoring:
-
-```
-┌─ Compute ──────────────────────────────┐
-│  AWS EC2  ·  Azure VM  ·  Docker       │
-├─ Data ─────────────────────────────────┤
-│  PostgreSQL  ·  Redis  ·  Amazon SQS   │
-├─ Serverless ───────────────────────────┤
-│  AWS Lambda (async tasks/notifications)│
-├─ Monitoring ───────────────────────────┤
-│  Datadog (infra/API)  ·  Opik (LLM)   │
-└────────────────────────────────────────┘
-```
-
----
-
-### 🛠️ ThinkAloud Tech Stack
+## Tech Stack
 
 <table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+    </td>
+  </tr>
   <tr>
     <td><strong>Backend</strong></td>
-    <td>FastAPI · SQLAlchemy · PostgreSQL · Redis · Celery</td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+    </td>
   </tr>
   <tr>
-    <td><strong>AI/ML</strong></td>
-    <td>LangGraph · LangChain · LLM APIs · Whisper</td>
+    <td><strong>AI / ML</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+    </td>
   </tr>
   <tr>
-    <td><strong>Infrastructure</strong></td>
-    <td>Docker · AWS (EC2, SQS, Lambda) · Azure VM</td>
+    <td><strong>Databases</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" />
+    </td>
   </tr>
   <tr>
-    <td><strong>Realtime</strong></td>
-    <td>LiveKit · WebRTC · VAD · Streaming TTS</td>
+    <td><strong>Cloud & DevOps</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
+      <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+    </td>
   </tr>
   <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React · Vite · Glassmorphism UI · SVG Analytics</td>
-  </tr>
-  <tr>
-    <td><strong>Observability</strong></td>
-    <td>Datadog · Opik (LLM Tracing)</td>
+    <td><strong>Tools</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+      <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
   </tr>
 </table>
 
----
+<br>
 
-### 🔮 Roadmap
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1" width="100%" />
 
-- 🤖 Multi-agent interview simulations
-- 📄 Resume-aware interview generation
-- 🧠 Personalized learning recommendations
-- 🏛️ Advanced system design interview support
-- 👥 Team-based mock interview sessions
-- 📚 AI-powered study planning
+<br>
 
----
+## Currently Exploring
 
-### 📊 GitHub Stats
+- **AI Agents at scale** — multi-agent orchestration, tool-use patterns, and autonomous workflows
+- **Advanced RAG** — hybrid search, re-ranking, chunking strategies, and evaluation frameworks
+- **Real-time AI** — low-latency voice pipelines, streaming inference, and WebRTC integration
+- **System Design** — distributed systems patterns for AI-heavy workloads
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=1" width="100%" />
+
+<br>
+
+## GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vishal160204&show_icons=true&theme=radical&hide_border=true&bg_color=080810" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=vishal160204&theme=radical&hide_border=true&background=080810" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vishal160204&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&icon_color=F59E0B&title_color=F59E0B" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=vishal160204&theme=radical&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" />
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal160204&layout=compact&theme=radical&hide_border=true&bg_color=080810" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal160204&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F59E0B" />
 </p>
 
----
-
-<p align="center">
-  <em>"The best way to predict the future is to build it — one project at a time."</em>
-</p>
+<br>
 
 <p align="center">
-  ⭐️ If you found my work interesting, consider giving a star!
+  <em>"The best way to predict the future is to build it."</em>
 </p>
+
+<p align="center">
+  <sub>Open to collaborations on AI, backend systems, and open-source projects. Feel free to reach out.</sub>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:1a1a2e,100:0D1117&height=120&section=footer" width="100%" />
