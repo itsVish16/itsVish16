@@ -154,12 +154,12 @@ I work primarily with **Python** and its ecosystem — FastAPI, Django, LangChai
 ## GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=vishal160204&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&icon_color=F59E0B&title_color=F59E0B" />
-  <img width="48%" src="https://streak-stats.demolab.com/?user=vishal160204&theme=radical&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=itsVish16&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&icon_color=F59E0B&title_color=F59E0B" />
+  <img width="48%" src="https://streak-stats.demolab.com/?user=itsVish16&theme=radical&hide_border=true&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakLabel=F59E0B" />
 </p>
 
 <p align="center">
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal160204&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F59E0B" />
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsvish16&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F59E0B" />
 </p>
 
 <br>
